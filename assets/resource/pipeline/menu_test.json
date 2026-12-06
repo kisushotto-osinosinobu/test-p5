@@ -1,0 +1,190 @@
+{
+    "MenuTestShop": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "action": "DoNothing", "timeout": 20000, "next": ["MenuTestShopClick"]
+    },
+    "MenuTestShopClick": {
+        "recognition": "TemplateMatch", "template": "menu_shop.png", "roi": [220, 0, 180, 130],
+        "threshold": 0.78, "action": "Click", "target": true, "post_delay": 2000,
+        "timeout": 10000, "next": ["MenuTestShopEntered"]
+    },
+    "MenuTestShopEntered": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "inverse": true, "action": "DoNothing", "post_delay": 1000,
+        "timeout": 20000, "next": ["MenuTestShopBack"]
+    },
+    "MenuTestShopBack": {
+        "recognition": "DirectHit", "action": "ClickKey", "key": [4], "post_delay": 2000,
+        "next": ["MenuTestShopReturned"]
+    },
+    "MenuTestShopReturned": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "action": "DoNothing", "timeout": 20000
+    },
+
+    "MenuTestPass": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "action": "DoNothing", "timeout": 20000, "next": ["MenuTestPassClick"]
+    },
+    "MenuTestPassClick": {
+        "recognition": "TemplateMatch", "template": "menu_pass.png", "roi": [300, 0, 170, 130],
+        "threshold": 0.78, "action": "Click", "target": true, "post_delay": 2000,
+        "timeout": 10000, "next": ["MenuTestPassEntered"]
+    },
+    "MenuTestPassEntered": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "inverse": true, "action": "DoNothing", "post_delay": 1000,
+        "timeout": 20000, "next": ["MenuTestPassBack"]
+    },
+    "MenuTestPassBack": {
+        "recognition": "DirectHit", "action": "ClickKey", "key": [4], "post_delay": 2000,
+        "next": ["MenuTestPassReturned"]
+    },
+    "MenuTestPassReturned": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "action": "DoNothing", "timeout": 20000
+    },
+
+    "MenuTestMail": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "action": "DoNothing", "timeout": 20000, "next": ["MenuTestMailClick"]
+    },
+    "MenuTestMailClick": {
+        "recognition": "TemplateMatch", "template": "menu_mail.png", "roi": [0, 260, 170, 150],
+        "threshold": 0.78, "action": "Click", "target": true, "post_delay": 2000,
+        "timeout": 10000, "next": ["MenuTestMailEntered"]
+    },
+    "MenuTestMailEntered": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "inverse": true, "action": "DoNothing", "post_delay": 1000,
+        "timeout": 20000, "next": ["MenuTestMailBack"]
+    },
+    "MenuTestMailBack": {
+        "recognition": "DirectHit", "action": "ClickKey", "key": [4], "post_delay": 2000,
+        "next": ["MenuTestMailReturned"]
+    },
+    "MenuTestMailReturned": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "action": "DoNothing", "timeout": 20000
+    },
+
+    "MenuTestSns": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "action": "DoNothing", "timeout": 20000, "next": ["MenuTestSnsClick"]
+    },
+    "MenuTestSnsClick": {
+        "recognition": "TemplateMatch", "template": "menu_sns.png", "roi": [0, 200, 160, 150],
+        "threshold": 0.78, "action": "Click", "target": true, "post_delay": 2000,
+        "timeout": 10000, "next": ["MenuTestSnsEntered"]
+    },
+    "MenuTestSnsEntered": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "inverse": true, "action": "DoNothing", "post_delay": 1000,
+        "timeout": 20000, "next": ["MenuTestSnsBack"]
+    },
+    "MenuTestSnsBack": {
+        "recognition": "DirectHit", "action": "ClickKey", "key": [4], "post_delay": 2000,
+        "next": ["MenuTestSnsReturned"]
+    },
+    "MenuTestSnsReturned": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "action": "DoNothing", "timeout": 20000
+    },
+
+    "MenuTestTask": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "action": "DoNothing", "timeout": 20000, "next": ["MenuTestTaskClick"]
+    },
+    "MenuTestTaskClick": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "action": "Click", "target": true, "post_delay": 2000,
+        "timeout": 10000, "next": ["MenuTestTaskEntered"]
+    },
+    "MenuTestTaskEntered": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "inverse": true, "action": "DoNothing", "post_delay": 1000,
+        "timeout": 20000, "next": ["MenuTestTaskBack"]
+    },
+    "MenuTestTaskBack": {
+        "recognition": "DirectHit", "action": "ClickKey", "key": [4], "post_delay": 2000,
+        "next": ["MenuTestTaskReturned"]
+    },
+    "MenuTestTaskReturned": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "action": "DoNothing", "timeout": 20000
+    },
+
+    "MenuTestPalace": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "action": "DoNothing", "timeout": 20000, "next": ["MenuTestPalaceClick"]
+    },
+    "MenuTestPalaceClick": {
+        "recognition": "TemplateMatch", "template": "menu_palace.png", "roi": [810, 510, 230, 210],
+        "threshold": 0.78, "action": "Click", "target": true, "post_delay": 5000,
+        "timeout": 10000, "next": ["MenuTestPalaceEntered"]
+    },
+    "MenuTestPalaceEntered": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "inverse": true, "action": "DoNothing", "post_delay": 1000,
+        "timeout": 20000, "next": ["MenuTestPalaceBack"]
+    },
+    "MenuTestPalaceBack": {
+        "recognition": "DirectHit", "action": "ClickKey", "key": [4], "post_delay": 1000,
+        "next": ["MenuTestPalaceConfirm"]
+    },
+    "MenuTestPalaceConfirm": {
+        "recognition": "TemplateMatch", "template": "palace_confirm_yes.png", "roi": [980, 300, 300, 240],
+        "threshold": 0.8, "action": "Click", "target": true, "post_delay": 2500,
+        "timeout": 10000, "next": ["MenuTestPalaceReturned"]
+    },
+    "MenuTestPalaceReturned": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "action": "DoNothing", "timeout": 20000
+    },
+
+    "MenuTestCity": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "action": "DoNothing", "timeout": 20000, "next": ["MenuTestCityClick"]
+    },
+    "MenuTestCityClick": {
+        "recognition": "TemplateMatch", "template": "menu_city.png", "roi": [930, 510, 230, 210],
+        "threshold": 0.78, "action": "Click", "target": true, "post_delay": 2000,
+        "timeout": 10000, "next": ["MenuTestCityEntered"]
+    },
+    "MenuTestCityEntered": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "inverse": true, "action": "DoNothing", "post_delay": 1000,
+        "timeout": 20000, "next": ["MenuTestCityBack"]
+    },
+    "MenuTestCityBack": {
+        "recognition": "DirectHit", "action": "ClickKey", "key": [4], "post_delay": 2000,
+        "next": ["MenuTestCityReturned"]
+    },
+    "MenuTestCityReturned": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "action": "DoNothing", "timeout": 20000
+    },
+
+    "MenuTestMetaverse": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "action": "DoNothing", "timeout": 20000, "next": ["MenuTestMetaverseClick"]
+    },
+    "MenuTestMetaverseClick": {
+        "recognition": "TemplateMatch", "template": "menu_metaverse.png", "roi": [1040, 490, 240, 230],
+        "threshold": 0.78, "action": "Click", "target": true, "post_delay": 2500,
+        "timeout": 10000, "next": ["MenuTestMetaverseEntered"]
+    },
+    "MenuTestMetaverseEntered": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "inverse": true, "action": "DoNothing", "post_delay": 1000,
+        "timeout": 20000, "next": ["MenuTestMetaverseBack"]
+    },
+    "MenuTestMetaverseBack": {
+        "recognition": "DirectHit", "action": "ClickKey", "key": [4], "post_delay": 2500,
+        "next": ["MenuTestMetaverseReturned"]
+    },
+    "MenuTestMetaverseReturned": {
+        "recognition": "TemplateMatch", "template": "menu_task.png", "roi": [700, 520, 240, 200],
+        "threshold": 0.8, "action": "DoNothing", "timeout": 20000
+    }
+}

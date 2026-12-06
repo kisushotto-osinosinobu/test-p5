@@ -1,0 +1,6 @@
+{
+    "ConnectionCheck": {
+        "recognition": "DirectHit",
+        "action": "DoNothing"
+    }
+}

@@ -1,0 +1,71 @@
+{
+    "WakeUp": {
+        "recognition": "DirectHit",
+        "action": "DoNothing",
+        "timeout": 15000,
+        "next": ["WakeUpMainScreen", "WakeUpLoginTooFast", "WakeUpEnterGame", "WakeUpDesktopApp"]
+    },
+    "WakeUpDesktopApp": {
+        "recognition": "OCR",
+        "expected": ["女神异闻录.*夜幕魅影", "夜幕魅影"],
+        "threshold": 0.8,
+        "action": "Click",
+        "target": true,
+        "post_delay": 20000,
+        "timeout": 5000,
+        "next": ["WakeUpMainScreen", "WakeUpLoginTooFast", "WakeUpEnterGame", "WakeUpSkipIntro"]
+    },
+    "WakeUpSkipIntro": {
+        "recognition": "DirectHit",
+        "action": "Click",
+        "target": [640, 360],
+        "post_delay": 2000,
+        "timeout": 120000,
+        "next": ["WakeUpMainScreen", "WakeUpLoginTooFast", "WakeUpEnterGame"]
+    },
+    "WakeUpEnterGame": {
+        "recognition": "OCR",
+        "expected": ["进入游戏", "PRESS\\s*TO\\s*(START|SART)"],
+        "threshold": 0.75,
+        "action": "Click",
+        "target": true,
+        "post_delay": 15000,
+        "timeout": 120000,
+        "next": ["WakeUpMainScreen", "WakeUpLoginTooFast", "WakeUpEnterGameRetry"]
+    },
+    "WakeUpEnterGameRetry": {
+        "recognition": "OCR",
+        "expected": ["进入游戏", "PRESS\\s*TO\\s*(START|SART|SDART)"],
+        "threshold": 0.75,
+        "action": "Click",
+        "target": true,
+        "post_delay": 15000,
+        "max_hit": 3,
+        "timeout": 120000,
+        "next": ["WakeUpMainScreen", "WakeUpLoginTooFast", "WakeUpEnterGameRetry"]
+    },
+    "WakeUpLoginTooFast": {
+        "recognition": "OCR",
+        "expected": ["登录过快", "请稍后登录"],
+        "roi": [410, 310, 480, 110],
+        "threshold": 0.72,
+        "action": "Click",
+        "target": [1150, 420],
+        "post_delay": 20000,
+        "max_hit": 3,
+        "timeout": 120000,
+        "next": ["WakeUpMainScreen", "WakeUpLoginTooFast", "WakeUpEnterGame"]
+    },
+    "WakeUpMainScreen": {
+        "recognition": "OCR",
+        "expected": [
+            "涩谷",
+            "游戏所需资源尚未下载",
+            "我的宫殿",
+            "异世界",
+            "委托"
+        ],
+        "threshold": 0.8,
+        "action": "DoNothing"
+    }
+}

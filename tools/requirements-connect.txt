@@ -1,0 +1,2 @@
+maafw==5.14.3
+opencv-python==5.0.0.93

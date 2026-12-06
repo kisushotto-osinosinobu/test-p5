@@ -362,6 +362,8 @@ paket-files/
 .cr/personal
 
 # Python Tools for Visual Studio (PTVS)
+.venv/
+.setup-cache/
 __pycache__/
 *.pyc
 
@@ -452,3 +454,10 @@ tools/ImageCropper/**/*.png
 
 config
 debug
+dist/
+/build_material/
+/build_overlay/
+/dist_material/
+/dist_overlay/
+.setup-cache/
+ui-preview.png
